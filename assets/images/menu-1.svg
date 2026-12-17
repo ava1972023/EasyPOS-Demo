@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200">
+  <rect width="300" height="200" fill="#FDF8EC"/>
+  <circle cx="250" cy="36" r="48" fill="#D9891F" opacity="0.12"/>
+  <circle cx="44" cy="168" r="52" fill="#D9891F" opacity="0.10"/>
+  <ellipse cx="150" cy="118" rx="68" ry="26" fill="#F5D89B"/><ellipse cx="150" cy="110" rx="56" ry="20" fill="#E6A138"/><ellipse cx="145" cy="100" rx="28" ry="13" fill="#975014"/><circle cx="172" cy="104" r="7" fill="#7B8E2C"/><circle cx="122" cy="107" r="5" fill="#7B8E2C"/>
+  <text x="150" y="180" text-anchor="middle" font-family="Prompt, Loma, sans-serif" font-size="14" font-weight="700" fill="#975014">ข้าวหมกไก่</text>
+</svg>

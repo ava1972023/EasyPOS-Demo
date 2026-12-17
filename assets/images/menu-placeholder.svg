@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200">
+  <rect width="300" height="200" fill="#F5F7EC"/>
+  <g fill="none" stroke="#7B8E2C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.65">
+    <circle cx="150" cy="92" r="34"/>
+    <path d="M134 92h32M150 76v32"/>
+  </g>
+  <text x="150" y="154" text-anchor="middle" font-family="Prompt, Loma, sans-serif" font-size="14" font-weight="700" fill="#647521">EasyPOS Menu</text>
+</svg>

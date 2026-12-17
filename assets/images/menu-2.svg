@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200">
+  <rect width="300" height="200" fill="#F7F5F4"/>
+  <circle cx="250" cy="36" r="48" fill="#BC6B16" opacity="0.12"/>
+  <circle cx="44" cy="168" r="52" fill="#BC6B16" opacity="0.10"/>
+  <path d="M84 102h132c0 34-26 52-66 52s-66-18-66-52Z" fill="#7B6456"/><ellipse cx="150" cy="102" rx="66" ry="18" fill="#BC6B16"/><circle cx="132" cy="101" r="10" fill="#663516"/><circle cx="164" cy="103" r="9" fill="#E6A138"/><circle cx="150" cy="95" r="7" fill="#7B4016"/>
+  <text x="150" y="180" text-anchor="middle" font-family="Prompt, Loma, sans-serif" font-size="14" font-weight="700" fill="#663516">แกงมัสมั่นเนื้อ</text>
+</svg>
